@@ -58,3 +58,4 @@ lesson 44. Procedural Terrain: https://delilah07.github.io/threejs-journey-cours
 lesson 45. Post-processing: https://delilah07.github.io/threejs-journey-course/lesson-45/dist/ \
 lesson 46. Performance tips
 lesson 47. Intro and loading progress: https://delilah07.github.io/threejs-journey-course/lesson-47/dist/ \
+lesson 48. Mixing HTML and WebGL: https://delilah07.github.io/threejs-journey-course/lesson-48/dist/ \
