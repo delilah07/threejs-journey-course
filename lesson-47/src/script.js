@@ -4,18 +4,31 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { gsap } from 'gsap';
 
 // Loaders
+const loadingBarElement = document.querySelector('.loading-bar');
 const loadingManager = new THREE.LoadingManager(
   // Loaded
   () => {
-    console.log('loaded');
-    gsap.to(overlayMaterial.uniforms.uAlpha, {
-      duration: 3,
-      value: 0,
+    // window.setTimeout(() => {
+    //   gsap.to(overlayMaterial.uniforms.uAlpha, {
+    //     duration: 3,
+    //     value: 0,
+    //   });
+    //   loadingBarElement.classList.add('ended');
+    //   loadingBarElement.style.transform = '';
+    // }, 500);
+    gsap.delayedCall(0.5, () => {
+      gsap.to(overlayMaterial.uniforms.uAlpha, {
+        duration: 3,
+        value: 0,
+      });
+      loadingBarElement.classList.add('ended');
+      loadingBarElement.style.transform = '';
     });
   },
   // Progress
-  () => {
-    console.log('progress');
+  (itemUrl, itemsLoaded, itemsTotal) => {
+    const progressRatio = itemsLoaded / itemsTotal;
+    loadingBarElement.style.transform = `scaleX(${progressRatio})`;
   },
 );
 const gltfLoader = new GLTFLoader(loadingManager);
