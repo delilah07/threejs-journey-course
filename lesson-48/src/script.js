@@ -181,6 +181,12 @@ const tick = () => {
 
   // points
   for (const point of points) {
+    const screenPosition = point.position.clone();
+    screenPosition.project(camera);
+
+    const translateX = screenPosition.x * (sizes.width / 2);
+    const translateY = screenPosition.y * (sizes.height / 2);
+    point.element.style.transform = `translateX(${translateX}px) translateY(-${translateY}px)`;
   }
 
   // Render

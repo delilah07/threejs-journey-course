@@ -44,19 +44,19 @@ const updateAllMaterials = () => {
 
 // Environment map
 const environmentMap = cubeTextureLoader.load([
-  '/textures/environmentMaps/0/px.jpg',
-  '/textures/environmentMaps/0/nx.jpg',
-  '/textures/environmentMaps/0/py.jpg',
-  '/textures/environmentMaps/0/ny.jpg',
-  '/textures/environmentMaps/0/pz.jpg',
-  '/textures/environmentMaps/0/nz.jpg',
+  './textures/environmentMaps/0/px.jpg',
+  './textures/environmentMaps/0/nx.jpg',
+  './textures/environmentMaps/0/py.jpg',
+  './textures/environmentMaps/0/ny.jpg',
+  './textures/environmentMaps/0/pz.jpg',
+  './textures/environmentMaps/0/nz.jpg',
 ]);
 
 scene.background = environmentMap;
 scene.environment = environmentMap;
 
 // Models
-gltfLoader.load('/models/DamagedHelmet/glTF/DamagedHelmet.gltf', (gltf) => {
+gltfLoader.load('./models/DamagedHelmet/glTF/DamagedHelmet.gltf', (gltf) => {
   gltf.scene.scale.set(2, 2, 2);
   gltf.scene.rotation.y = Math.PI * 0.5;
   scene.add(gltf.scene);
@@ -265,7 +265,7 @@ const DisplacementTextureShader = {
 };
 const displacementTexturePass = new ShaderPass(DisplacementTextureShader);
 displacementTexturePass.material.uniforms.uNormalMap.value = textureLoader.load(
-  '/textures/interfaceNormalMap.png',
+  './textures/interfaceNormalMap.png',
 );
 displacementTexturePass.enabled = true;
 effectComposer.addPass(displacementTexturePass);
