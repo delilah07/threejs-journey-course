@@ -55,7 +55,14 @@ lesson 41. GPGPU Flow Field Particles: https://delilah07.github.io/threejs-journ
 lesson 42. Wobbly Sphere: https://delilah07.github.io/threejs-journey-course/lesson-42/dist/ \
 lesson 43. Sliced Model: https://delilah07.github.io/threejs-journey-course/lesson-43/dist/ \
 lesson 44. Procedural Terrain: https://delilah07.github.io/threejs-journey-course/lesson-44/dist/ \
+
+Chapter 05. Extra: 4 lessons \
+\
 lesson 45. Post-processing: https://delilah07.github.io/threejs-journey-course/lesson-45/dist/ \
-lesson 46. Performance tips
+lesson 46. Performance tips \
 lesson 47. Intro and loading progress: https://delilah07.github.io/threejs-journey-course/lesson-47/dist/ \
 lesson 48. Mixing HTML and WebGL: https://delilah07.github.io/threejs-journey-course/lesson-48/dist/ \
+
+Chapter 06. Portal Scene: 4 lessons \
+\
+lesson 49. Creating a scene in Blender \
